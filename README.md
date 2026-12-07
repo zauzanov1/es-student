@@ -1,0 +1,18 @@
+# es-student
+Курс «Встраиваемые системы» (ant-lab)
+
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-1-1-1.yml/badge.svg)
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-1-1-2.yml/badge.svg)
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-1-1-3.yml/badge.svg)
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-1-1-4.yml/badge.svg)
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-1-1-5.yml/badge.svg)
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-1-2-1.yml/badge.svg)
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-1-2-2.yml/badge.svg)
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-1-2-3.yml/badge.svg)
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-2-3-1.yml/badge.svg)
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-2-3-2.yml/badge.svg)
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-2-3-3.yml/badge.svg)
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-2-3-4.yml/badge.svg)
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-2-3-5.yml/badge.svg)
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-2-3-6.yml/badge.svg)
+![](https://github.com/zauzanov1/es-student/actions/workflows/check-2-3-7.yml/badge.svg)
